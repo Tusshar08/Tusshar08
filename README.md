@@ -22,7 +22,7 @@
 | :--- | :--- | :--- |
 | [TCP Load Balancer](https://github.com/Tusshar08/TCP-Load-Balancer) | TCP proxy and file server with health checks, automatic failover and four scheduling policies | C++17, POSIX sockets |
 | [RoadGuard AI](https://github.com/Tusshar08/GridLock_Phase2) | Road closure and clearance time prediction from traffic incident reports ([live](https://roadguarda1.streamlit.app/)) | Python, CatBoost |
-| [ONCache Eviction](https://github.com/Tusshar08/OnCache-Value-Aware-Eviction) | Simulation of value-aware cache eviction for container networking, with Prince Chaudhary | Python, eBPF |
+| [ONCache Eviction](https://github.com/Tusshar08/OnCache-Value-Aware-Eviction) | Simulation of value-aware cache eviction for container networking | Python, eBPF |
 | [Branch Predictor](https://github.com/Tusshar08/Branch-Predictor) | TAGE-SC-L-style branch predictor within a 64 Kbit storage budget | C++ |
 | [Persistent AVL VCS](https://github.com/Tusshar08/Persistent-AVL-VCS) | Version control system based on a persistent AVL tree with structural sharing | Java |
 | [Ascon-AEAD128](https://github.com/Tusshar08/Ascon-AEAD-Diffie-Hellman) | Implementation of the NIST lightweight encryption standard with Diffie–Hellman key exchange | Java |
