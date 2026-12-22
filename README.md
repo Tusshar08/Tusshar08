@@ -1,42 +1,38 @@
-# Tusshar Raj Kashyap
+<p align="center">
+  <img src="header.svg" width="100%" alt="Tusshar Raj Kashyap. M.Tech in Cyber Security, IIT Delhi. Seeking SDE, AI/ML, systems and networking roles." />
+</p>
 
-M.Tech student in Cyber Security at IIT Delhi and former software engineer. I build systems and networking software in C++ and Java, and applied machine learning in Python.
-
-**Open to SDE, AI/ML, and systems and networking roles.**
-
-## Selected work
-
-**Systems and networking**
-
-- [TCP Load Balancer](https://github.com/Tusshar08/TCP-Load-Balancer): a multithreaded C++17 proxy and file server built on POSIX sockets, with health checks, failover and four request schedulers.
-- [Value-Aware Eviction for ONCache](https://github.com/Tusshar08/OnCache-Value-Aware-Eviction): a simulator for better eviction in eBPF caches. It cuts modelled per-packet processing by 2.2–6.5 percentage points against the kernel's LRU. Team project with Prince Chaudhary.
-- [Branch Predictor](https://github.com/Tusshar08/Branch-Predictor): five branch predictors in C++, including a TAGE-SC-L-style design, within a 64 Kbit budget. Built on a provided simulator framework.
-- [Inter-AS Routing Simulator](https://github.com/Tusshar08/Inter-AS-Routing-Simulator): ns-3 experiments on peering, routing policy and link failure.
-
-**Machine learning**
-
-- [RoadGuard AI](https://github.com/Tusshar08/GridLock_Phase2): predicts road closures (ROC-AUC 0.889) and clearance times from traffic reports. [Live app](https://roadguarda1.streamlit.app/)
-
-**Data structures and cryptography**
-
-- [Persistent AVL Version Control](https://github.com/Tusshar08/Persistent-AVL-VCS): a small version control system in Java whose commits share unchanged subtrees, with a browser visualizer.
-- [Ascon-AEAD128 with Diffie–Hellman](https://github.com/Tusshar08/Ascon-AEAD-Diffie-Hellman): the NIST lightweight encryption standard from scratch in Java, checked against all 1,089 official test vectors.
+<p align="center">
+  <a href="https://www.linkedin.com/in/tusshar-raj-kashyap-b23284221/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+  <a href="mailto:tussharrajkashyap@gmail.com"><img src="https://img.shields.io/badge/Email-B83A2E?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://leetcode.com/u/tussharraj08/"><img src="https://img.shields.io/badge/LeetCode-A86A0B?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+</p>
 
 ## Experience
 
-- **Associate Analyst, Ipsos Research** (Mar 2025 – Jul 2025): built automated ETL pipelines in SQL and Python over million-row datasets from 10–20 sources.
-- **Software Engineer, LivNSense GreenOps** (Jul 2024 – Feb 2025): shipped monthly builds of a multithreaded C++ safety system running YOLOv8 on Intel OpenVINO, configurable for up to 100 cameras.
-- **Research Intern, S.N. Bose Summer Internship Programme, NIT Silchar** (Jun 2023 – Aug 2023): designed a hybrid U-Net for brain tumor segmentation, raising the Dice score from 0.71 to 0.81 over a baseline 2D U-Net.
+| Role | Period | Work |
+| :--- | :--- | :--- |
+| **Associate Analyst**<br>Ipsos | Mar&nbsp;2025&nbsp;–<br>Jul&nbsp;2025 | ETL pipelines in SQL and Python that prepared data from 10–20 sources for marketing mix modelling |
+| **Software Engineer**<br>LivNSense GreenOps | Jul&nbsp;2024&nbsp;–<br>Feb&nbsp;2025 | Multithreaded C++ video analytics for workplace safety, with YOLOv8 inference on Intel OpenVINO |
+| **Research Intern**<br>NIT Silchar | Jun&nbsp;2023&nbsp;–<br>Aug&nbsp;2023 | Hybrid U-Net for brain tumour segmentation on the BraTS 2020 MRI dataset |
 
-## Education
+## Projects
 
-- M.Tech in Cyber Security, Indian Institute of Technology Delhi
-- B.Tech, National Institute of Technology Silchar (2024)
+| Project | Description | Technologies |
+| :--- | :--- | :--- |
+| [TCP Load Balancer](https://github.com/Tusshar08/TCP-Load-Balancer) | TCP proxy and file server with health checks, automatic failover and four scheduling policies | C++17, POSIX sockets |
+| [RoadGuard AI](https://github.com/Tusshar08/GridLock_Phase2) | Road closure and clearance time prediction from traffic incident reports ([live](https://roadguarda1.streamlit.app/)) | Python, CatBoost |
+| [ONCache Eviction](https://github.com/Tusshar08/OnCache-Value-Aware-Eviction) | Simulation of value-aware cache eviction for container networking, with Prince Chaudhary | Python, eBPF |
+| [Branch Predictor](https://github.com/Tusshar08/Branch-Predictor) | TAGE-SC-L-style branch predictor within a 64 Kbit storage budget | C++ |
+| [Persistent AVL VCS](https://github.com/Tusshar08/Persistent-AVL-VCS) | Version control system based on a persistent AVL tree with structural sharing | Java |
+| [Ascon-AEAD128](https://github.com/Tusshar08/Ascon-AEAD-Diffie-Hellman) | Implementation of the NIST lightweight encryption standard with Diffie–Hellman key exchange | Java |
+| [Date Invite](https://github.com/Tusshar08/Date-Invite) | Full-stack invitation and scheduling application with an admin dashboard and email notifications ([live](https://itsadate.onrender.com/)) | Node.js, Express, SQLite |
 
-## Tools
+## Technical skills
 
-C++, Java, Python, SQL, JavaScript · POSIX sockets, pthreads, ns-3 · CatBoost, LightGBM, XGBoost, OpenVINO, Streamlit, FastAPI, Docker
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/tusshar-raj-kashyap-b23284221/) · [Email](mailto:tussharrajkashyap@gmail.com)
+| Area | Technologies |
+| :--- | :--- |
+| Languages | ![C++](https://img.shields.io/badge/C%2B%2B-1F5FA8?style=flat-square&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-1F5FA8?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-1F5FA8?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-1F5FA8?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-1F5FA8?style=flat-square&logo=javascript&logoColor=white) |
+| Systems | ![Linux](https://img.shields.io/badge/Linux-0F766E?style=flat-square&logo=linux&logoColor=white) ![POSIX sockets](https://img.shields.io/badge/POSIX_sockets-0F766E?style=flat-square) ![ns-3](https://img.shields.io/badge/ns--3-0F766E?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-0F766E?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-0F766E?style=flat-square&logo=git&logoColor=white) |
+| Machine learning | ![CatBoost](https://img.shields.io/badge/CatBoost-6B46A8?style=flat-square) ![LightGBM](https://img.shields.io/badge/LightGBM-6B46A8?style=flat-square) ![XGBoost](https://img.shields.io/badge/XGBoost-6B46A8?style=flat-square) ![YOLOv8](https://img.shields.io/badge/YOLOv8-6B46A8?style=flat-square) ![OpenVINO](https://img.shields.io/badge/OpenVINO-6B46A8?style=flat-square) |
+| Web | ![Node.js](https://img.shields.io/badge/Node.js-B4530A?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-B4530A?style=flat-square&logo=express&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-B4530A?style=flat-square&logo=sqlite&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-B4530A?style=flat-square&logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-B4530A?style=flat-square&logo=streamlit&logoColor=white) |
