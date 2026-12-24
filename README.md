@@ -22,12 +22,12 @@
 | Project | Description | Technologies |
 | :--- | :--- | :--- |
 | [TCP Load Balancer](https://github.com/Tusshar08/TCP-Load-Balancer) | TCP proxy and file server with health checks, automatic failover and four scheduling policies | C++17, POSIX sockets |
-| [SDN Routing](https://github.com/Tusshar08/sdn-routing) | Reactive, proactive, bandwidth-cost and congestion-aware OpenFlow controllers, measured on an emulated network | Python, Ryu, Mininet |
+| [SDN Routing](https://github.com/Tusshar08/SDN-Routing) | Reactive, proactive, bandwidth-cost and congestion-aware OpenFlow controllers, measured on an emulated network | Python, Ryu, Mininet |
 | [RoadGuard AI](https://github.com/Tusshar08/GridLock_Phase2) | Road closure and clearance time prediction from traffic incident reports ([live](https://roadguarda1.streamlit.app/)) | Python, CatBoost |
-| [ML Attack and Defence](https://github.com/Tusshar08/ml-attack-defense) | Evasion, data poisoning and membership inference attacks on a CIFAR-10 classifier, each with a measured defence | Python, PyTorch |
+| [ML Attack and Defence](https://github.com/Tusshar08/ML-Attack-Defense) | Evasion, data poisoning and membership inference attacks on a CIFAR-10 classifier, each with a measured defence | Python, PyTorch |
 | [ONCache Eviction](https://github.com/Tusshar08/OnCache-Value-Aware-Eviction) | Simulation of value-aware cache eviction for container networking | Python, eBPF |
 | [Branch Predictor](https://github.com/Tusshar08/Branch-Predictor) | TAGE-SC-L-style branch predictor within a 64 Kbit storage budget | C++ |
-| [CVE Search](https://github.com/Tusshar08/cve-search) | Keyword, embedding and hybrid search over NVD and CISA KEV records, with a retrieval benchmark | Python, SQLite |
+| [CVE Search](https://github.com/Tusshar08/CVE-Search) | Keyword, embedding and hybrid search over NVD and CISA KEV records, with a retrieval benchmark | Python, SQLite |
 | [Persistent AVL VCS](https://github.com/Tusshar08/Persistent-AVL-VCS) | Version control system based on a persistent AVL tree with structural sharing | Java |
 | [Ascon-AEAD128](https://github.com/Tusshar08/Ascon-AEAD-Diffie-Hellman) | Implementation of the NIST lightweight encryption standard with Diffie–Hellman key exchange | Java |
 | [Date Invite](https://github.com/Tusshar08/Date-Invite) | Full-stack invitation and scheduling application with an admin dashboard and email notifications ([live](https://itsadate.onrender.com/)) | Node.js, Express, SQLite |
