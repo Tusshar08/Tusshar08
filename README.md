@@ -15,7 +15,7 @@
 | :--- | :--- | :--- |
 | **Associate Analyst**<br>Ipsos | Mar&nbsp;2025&nbsp;–<br>Jul&nbsp;2025 | ETL pipelines in SQL and Python that prepared data from 10–20 sources for marketing mix modelling |
 | **Software Engineer**<br>LivNSense GreenOps | Jul&nbsp;2024&nbsp;–<br>Feb&nbsp;2025 | Multithreaded C++ video analytics for workplace safety, with YOLOv8 inference on Intel OpenVINO |
-| **Research Intern**<br>NIT Silchar | Jun&nbsp;2023&nbsp;–<br>Aug&nbsp;2023 | Hybrid U-Net for brain tumour segmentation on the BraTS 2020 MRI dataset |
+| **Research Intern**<br>NIT Silchar | Jun&nbsp;2023&nbsp;–<br>Jul&nbsp;2023 | Hybrid U-Net for brain tumour segmentation on the BraTS 2020 MRI dataset |
 
 ## Projects
 
