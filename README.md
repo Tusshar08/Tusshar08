@@ -29,6 +29,8 @@
 | [Ascon-AEAD128](https://github.com/Tusshar08/Ascon-AEAD-Diffie-Hellman) | Implementation of the NIST lightweight encryption standard with Diffie–Hellman key exchange | Java |
 | [SDN Routing](https://github.com/Tusshar08/SDN-Routing) | Reactive, proactive, bandwidth-cost and congestion-aware OpenFlow controllers, measured on an emulated network | Python, Ryu, Mininet |
 | [Persistent AVL VCS](https://github.com/Tusshar08/Persistent-AVL-VCS) | Version control system based on a persistent AVL tree with structural sharing | Java |
+| [CVE Search](https://github.com/Tusshar08/CVE-Search) | Keyword, embedding and hybrid search over NVD and CISA KEV records, with a retrieval benchmark | Python, SQLite |
+| [Date Invite](https://github.com/Tusshar08/Date-Invite) | Full-stack invitation and scheduling application with an admin dashboard and email notifications ([live](https://itsadate.onrender.com/)) | Node.js, Express, SQLite |
 
 ## Technical skills
 
